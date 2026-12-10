@@ -1,7 +1,7 @@
 # LogisticsShippingRates
 this is a school practice project
 
-##Contribution Guidlines
+## Contribution Guidlines
 Please consider the below factors while contributing
 
 Code Style:
